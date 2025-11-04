@@ -1,0 +1,165 @@
+body {
+    font-family: Roboto, Arial, sans-serif;
+    background-color: #fafafa;
+    margin: 0;
+}
+
+nav {
+    display: flex;                          
+    justify-content: space-between;         
+    align-items: center;
+    background-color: #fff;
+    box-shadow: rgba(27, 31, 35, 0.1) 0px 1px 3px;
+    padding: 10px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.nav-left,
+.nav-center,
+.nav-right {
+    display: flex;
+    align-items: center;
+}
+
+.nav-left {
+    gap: 15px;
+}
+
+.nav-center {
+    flex: 1;
+    justify-content: center;
+    gap: 10px;
+}
+
+.nav-right {
+    gap: 15px;
+}
+
+.nav-center input {
+    width: 90%;
+    padding: 9px;
+    border: 1px solid #ccc;
+    border-radius: 25px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.nav-center input:focus {
+    border-color: #0073e6;
+    box-shadow: 0 0 4px rgba(0, 115, 230, 0.4);
+}
+
+.nav-center i {
+    background: #f5ecec;
+    padding: 8px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.nav-center i:hover {
+    background: #e0dcdc;
+}
+
+.nav-right i,
+.nav-left i {
+    cursor: pointer;
+    transition: transform 0.3s, color 0.3s;
+}
+
+.nav-right i:hover,
+.nav-left i:hover {
+    transform: scale(1.1);
+    color: #0073e6;
+}
+
+header {
+    width: 93%;
+    margin: 16px auto 0;
+    padding: 10px 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+header span {
+    padding: 10px 18px;
+    background: #e2e0e0;
+    border-radius: 40px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: all 0.3s;
+}
+
+header span:hover {
+    background: #d0cece;
+}
+
+.active {
+    background: #000;
+    color: #fff;
+}
+
+.video-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 25px;
+    width: 93%;
+    margin: 20px auto 40px;
+}
+
+.video {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.video:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.video-thumbnail img {
+    width: 100%;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.video:hover .video-thumbnail img {
+    transform: scale(1.02);
+}
+
+.video-text {
+    display: flex;
+    margin-top: 10px;
+    gap: 10px;
+}
+
+.video-text img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.text {
+    line-height: 1.5;
+}
+
+.text p {
+    margin: 0;
+    margin-top: 10px;
+}
+
+.text p,
+.text span {
+    color: rgb(105, 102, 102);
+}
+
+.text strong {
+    font-weight: 500;
+}
